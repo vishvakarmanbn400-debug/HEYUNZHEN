@@ -1,0 +1,7 @@
+### NOTE
+# This file is not in use, please add your dependencies to the module's config file:
+# dependencies:
+#   python:
+#     - <dependency>
+#   unix:
+#     - <dependency>
